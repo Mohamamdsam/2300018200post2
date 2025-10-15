@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/bag"
+        android:padding="12dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="DESTINASI  YOGYAKARTA"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/haeder"
+            android:layout_gravity="center_vertical">
+
+        </TextView>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="45dp"
+                android:background="@color/haeder"
+                android:elevation="3dp"
+                android:padding="0dp">
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/sam11"
+                android:scaleType="centerCrop"
+                android:contentDescription="gambar_wisata"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MALIOBORO"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/black"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Malioboro adalah salah satu destinasi wisata terkenal di Yogyakarta yang menjadi pusat keramaian dan ikon kota. Jalan ini dipenuhi dengan berbagai toko, pedagang kaki lima, dan pusat oleh-oleh yang menjual batik, kerajinan tangan, serta kuliner khas Jogja seperti gudeg"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="4dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Suka"
+                android:backgroundTint="@color/bag"
+                android:textColor="@color/Textbtn"
+                android:layout_marginEnd="8dp"
+                tools:ignore="ButtonStyle"/>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bagikan"
+                    android:backgroundTint="@color/bag"
+                    android:textColor="@color/Textbtn"
+                    android:layout_marginEnd="8dp"
+                    tools:ignore="ButtonStyle"/>
+
+
+
+
+
+
+                </LinearLayout>
+            </LinearLayout>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="16dp"
+    android:background="@color/haeder"
+    android:elevation="3dp"
+    android:padding="8dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:src="@drawable/sam2"
+        android:scaleType="centerCrop"
+        android:contentDescription="gambar_wisata"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TUGU YOGYAKARTA"
+        android:textStyle="bold"
+        android:textSize="16dp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/black"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tugu Jogja adalah salah satu landmark paling ikonik di Yogyakarta yang terletak di pertemuan Jalan Mangkubumi, Jalan Sudirman, dan Jalan AM Sangaji. Monumen ini dibangun pada masa Sultan Hamengkubuwono I dan menjadi simbol filosofi hubungan antara Tuhan, manusia, dan alam"
+        android:textColor="@color/black"
+        android:layout_marginTop="4dp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suka"
+            android:backgroundTint="@color/bag"
+            android:textColor="@color/haeder"
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtonStyle"/>
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bagikan"
+            android:backgroundTint="@color/bag"
+            android:textColor="@color/haeder"
+            tools:ignore="ButtonStyle"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="6dp"
+        android:background="@color/haeder"
+        android:elevation="3dp"
+        android:padding="8dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:src="@drawable/sam3"
+            android:scaleType="centerCrop"
+            android:contentDescription="gambar_wisata"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ALUN ALUN KIDUL"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/black" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alun-Alun Kidul (sering disebut Alkid) adalah salah satu tempat wisata populer di Yogyakarta yang terletak di belakang Keraton Yogyakarta. Tempat ini dikenal dengan suasananya yang ramai terutama pada malam hari, ketika banyak pengunjung datang untuk bersantai, menikmati kuliner kaki lima, atau mencoba wahana unik seperti sepeda hias berlampu warna-warni."
+            android:textColor="@color/black"
+            android:layout_marginTop="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suka"
+            android:backgroundTint="@color/bag"
+            android:textColor="@color/haeder"
+            android:layout_marginEnd="8dp"
+            tools:ignore="ButtobStyle"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bagikan"
+                android:backgroundTint="@color/bag"
+                android:textColor="@color/haeder"
+                android:layout_marginEnd="8dp"
+                tools:ignore="ButtobStyle"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tombol Aksi Dibawah"
+        android:backgroundTint="@color/bag"
+        android:textColor="@color/haeder"
+        android:padding="12dp"
+        android:textStyle="bold"
+        android:layout_alignParentBottom="true"
+        android:elevation="6dp"
+        tools:ignore="ButtonStyle"/>
+</RelativeLayout>
